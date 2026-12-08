@@ -56,3 +56,8 @@
 # # Require: succeeds — fetches the most recent archived copy
 # Require::Install("knn")
 
+## ----eval=FALSE,message=FALSE-------------------------------------------------
+# pkgSnapshot("packageVersions.txt")
+# # later, or on another machine
+# Require::Install(packageVersionFile = "packageVersions.txt")
+
