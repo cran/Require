@@ -14,8 +14,8 @@ Description: A single key function, 'Require' that makes rerun-tolerant
     the user or developer.
 URL: https://Require.predictiveecology.org,
         https://github.com/PredictiveEcology/Require
-Date: 2026-12-07
-Version: 2.2.0
+Date: 2026-12-17
+Version: 2.2.1
 Authors@R: c(
     person(given = "Eliot J B",
            family = "McIntire",
@@ -49,7 +49,7 @@ Collate: 'CRAN.R' 'Require-helpers.R' 'Require-package.R' 'Require2.R'
         'pkgSnapshot.R' 'setLibPaths.R' 'setup.R' 'zzz.R'
 Config/testthat/edition: 3
 NeedsCompilation: no
-Packaged: 2026-12-08 00:16:15 UTC; emcintir
+Packaged: 2026-12-18 04:34:56 UTC; emcintir
 Author: Eliot J B McIntire [aut, cre] (ORCID:
     <https://orcid.org/0000-0002-6914-8316>),
   Alex M Chubaty [ctb] (ORCID: <https://orcid.org/0000-0001-7146-8135>),
@@ -57,4 +57,4 @@ Author: Eliot J B McIntire [aut, cre] (ORCID:
     of Natural Resources Canada [cph]
 Maintainer: Eliot J B McIntire <eliot.mcintire@canada.ca>
 Repository: CRAN
-Date/Publication: 2026-12-08 20:00:17 UTC
+Date/Publication: 2026-12-18 05:10:32 UTC
